@@ -30,5 +30,5 @@ This project was developed as part of an internship at Code Technologies.
 4. Scan the QR code using Expo Go app  
 
 ## Author
-Hemanth M B  
+Pranav M Prasad 
 Intern – Codec Technologies
